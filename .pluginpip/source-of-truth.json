@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "pluginpip-github-profile",
+  "name": "PluginPip GitHub Profile",
+  "type": "documentation",
+  "status": "PRODUCTION",
+  "canonical": true,
+  "canonical_role": "Public PluginPip GitHub profile repository",
+  "provenance": {
+    "rights_status": "PLUGINPIP-ORIGINAL",
+    "third_party_required": false,
+    "copyright_notice": "Copyright © PluginPip 2026. All rights reserved.",
+    "notes": "Current canonical PluginPip public GitHub profile content."
+  },
+  "metadata": {
+    "owner": "PluginPip",
+    "publisher": "PluginPip",
+    "copyright": "Copyright © PluginPip 2026. All rights reserved."
+  }
+}
